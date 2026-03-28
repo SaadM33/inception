@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inception - sel-maaq</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐳 Inception Infrastructure</h1>
+            <p class="subtitle">Containerized Multi-Service Architecture</p>
+        </header>
+        
+        <main>
+            <section class="info-card">
+                <h2>About This Project</h2>
+                <p>Inception is a Docker-based infrastructure project that demonstrates containerization, orchestration, and system administration skills.</p>
+                <p>This static site is served by an independent NGINX container with its own SSL configuration, showcasing the modularity of Docker services.</p>
+            </section>
+
+            <section class="info-card">
+                <h2>Architecture Overview</h2>
+                <div class="architecture">
+                    <div class="layer">
+                        <h4>🌐 Web Layer</h4>
+                        <p>NGINX reverse proxy with TLSv1.2/1.3 handling HTTPS requests and SSL termination</p>
+                    </div>
+                    <div class="layer">
+                        <h4>⚙️ Application Layer</h4>
+                        <p>WordPress with PHP-FPM 8.2, integrated with Redis for object caching</p>
+                    </div>
+                    <div class="layer">
+                        <h4>💾 Data Layer</h4>
+                        <p>MariaDB for persistent storage, Redis for in-memory caching</p>
+                    </div>
+                    <div class="layer">
+                        <h4>🔧 Management Layer</h4>
+                        <p>Adminer for database admin, FTP for file transfers, cAdvisor for monitoring</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-card">
+                <h2>Running Services</h2>
+                <div class="services-grid">
+                    <div class="service mandatory">
+                        <h3>🔒 NGINX</h3>
+                        <p>Web server & SSL</p>
+                        <span class="badge">Core</span>
+                    </div>
+                    <div class="service mandatory">
+                        <h3>📝 WordPress</h3>
+                        <p>CMS + PHP-FPM</p>
+                        <span class="badge">Core</span>
+                    </div>
+                    <div class="service mandatory">
+                        <h3>🗄️ MariaDB</h3>
+                        <p>Database</p>
+                        <span class="badge">Core</span>
+                    </div>
+                    <div class="service bonus">
+                        <h3>⚡ Redis</h3>
+                        <p>Cache layer</p>
+                        <span class="badge bonus-badge">Bonus</span>
+                    </div>
+                    <div class="service bonus">
+                        <h3>🎛️ Adminer</h3>
+                        <p>DB Manager</p>
+                        <span class="badge bonus-badge">Bonus</span>
+                    </div>
+                    <div class="service bonus">
+                        <h3>📄 Static Site</h3>
+                        <p>This page!</p>
+                        <span class="badge bonus-badge">Bonus</span>
+                    </div>
+                    <div class="service bonus">
+                        <h3>📁 FTP</h3>
+                        <p>File transfer</p>
+                        <span class="badge bonus-badge">Bonus</span>
+                    </div>
+                    <div class="service bonus">
+                        <h3>📊 cAdvisor</h3>
+                        <p>Monitoring</p>
+                        <span class="badge bonus-badge">Bonus</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-card">
+                <h2>Technical Details</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <h4>Base Images</h4>
+                        <p>Debian Bookworm</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Orchestration</h4>
+                        <p>Docker Compose</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Network</h4>
+                        <p>Bridge (isolated)</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Storage</h4>
+                        <p>Bind mounts</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Security</h4>
+                        <p>SSL/TLS 1.2+</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Automation</h4>
+                        <p>Makefile + scripts</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-card">
+                <h2>Access Points</h2>
+                <div class="links">
+                    <a href="https://sel-maaq.42.fr" target="_blank">🌐 Main WordPress Site</a>
+                    <a href="https://sel-maaq.42.fr/adminer" target="_blank">🎛️ Database Manager</a>
+                    <a href="http://localhost:8090" target="_blank">📊 Container Monitor</a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>🎓 42 School - System Administration Project</p>
+            <p>Developed by <strong>sel-maaq</strong> | 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
